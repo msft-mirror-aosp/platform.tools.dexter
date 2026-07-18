@@ -16,18 +16,20 @@
 
 #include "slicer/writer.h"
 
+#include <assert.h>
+#include <string.h>
+
+#include <algorithm>
+#include <cstdlib>
+#include <type_traits>
+#include <vector>
+
 #include "slicer/common.h"
-#include "slicer/scopeguard.h"
 #include "slicer/dex_bytecode.h"
 #include "slicer/dex_format.h"
 #include "slicer/dex_ir.h"
 #include "slicer/dex_leb128.h"
-
-#include <assert.h>
-#include <type_traits>
-#include <vector>
-#include <string.h>
-#include <algorithm>
+#include "slicer/scopeguard.h"
 
 namespace dex {
 
